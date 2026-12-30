@@ -1,0 +1,39 @@
+# Credentials and local settings
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python and editors
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Corpus, training data, model weights and generated outputs
+/data/
+/data_sft/
+/models/
+/results/
+/lora_output/
+/rag_index/
+checkpoint-*/
+*.jsonl
+*.pdf
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.pkl
+*.faiss
+*.log
+*.out
+chat_history_*.json
